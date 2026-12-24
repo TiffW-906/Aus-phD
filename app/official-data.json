@@ -1,6 +1,6 @@
 {
-  "checkedOn": "2026-10-14",
-  "checkedAt": "2026-10-14T03:00:22Z",
+  "checkedOn": "2026-12-21",
+  "checkedAt": "2026-12-21T00:51:36Z",
   "schools": {
     "sydney": {
       "intake": "入學申請全年開放；現行 7/1 入學於同年 3/31 截止（僅入學）。國際生 RTP 獎學金官方時程：2028 RP1/2 於 2027/9/10 截止、11/16 起發結果；2028 RP3/4（下半年）預估 2027 年 12 月中截止、2028 年 2 月中起發結果（校方標示為估計）。"
@@ -11,8 +11,9 @@
       "note": "Art 申請研究計畫 2–5 頁；先討論教授與共同指導。自 2026 年 6 月起，EOI 須附 In-Principle Supervisor Supporting Statement 表。"
     },
     "unsw": {
-      "defer": "學院 Art & Design 頁列 2028 T1/T2/T3；學院總頁國際生獎學金表的開始時間列「2028」（國內生表列 T1 2028）。H2 開始與資助仍建議書面確認。",
-      "note": "EOI 時須英文達標並有至少一位教授支持；正式申請需兩位合資格教授。申請英文豁免者須在 EOI 截止前 8 週送出（2028 輪即約 2027/1/15）。"
+      "intake": "2028 Term 1（2028/1 開始）國際生主要獎學金：學系 EOI 2027/3/12、正式申請 2027/4/16、2027/7/23–8/6 發 offer。UNSW 全校 HDR 行事曆另列 2028 Term 2（4 月開始）與 Term 3（8 月開始）國際生主要獎學金：申請截止 2027/8/13、2027/11/19–12/3 發 offer。",
+      "defer": "學院總頁（2026/12 改版）寫 ADA 每年只開一輪國際生主要獎學金（RTPI/UIPA），對應 HDR Term 1；學系 Art & Design 頁仍寫「2028 Term 1、2 或 3」並沿用 3/12、4/16；全校行事曆列 Term 2/3 截止 2027/8/13。三處不一致：H2（2028 Term 3）能否申請 ADA 主要獎學金，須向學院書面確認。",
+      "note": "EOI 時須英文達標並有至少一位教授支持；正式申請需兩位合資格教授。申請英文豁免須再提早 8 週送 EOI：依學系 EOI 截止 3/12 約為 2027/1/15；學院新寫法（申請截止前 4 週＋8 週）約為 2027/1/22，請以較早的 1/15 準備。"
     }
   },
   "announcements": [
@@ -75,6 +76,26 @@
       "title": "Sydney 公布 2028 國際生 RTP 獎學金時程：下半年入學預估 2027 年 12 月中截止",
       "summary": "官方 RTP 國際生時程表：2028 Research Period 1/2 於 2027/9/10 截止、2027/11/16 起發結果；2028 Research Period 3/4（下半年）預估 2027 年 12 月中截止、2028 年 2 月中起發結果、3 月中定案（校方標示為估計）。影響：若以 2028 H2 入學並申請獎學金，送件時間應以 2027 年 12 月中為準，比網站原本記錄的 2028/3/31 入學規劃期限早約三個半月；3/31 只適用不申請獎學金的入學申請。建議把「Sydney：H2 入學申請規劃期限」任務提前到 2027 年 12 月初。",
       "source": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    },
+    {
+      "id": "2026-12-21-unsw-hdr-calendar-2028",
+      "school": "unsw",
+      "kind": "scholarship",
+      "publishedAt": "",
+      "detectedAt": "2026-12-21",
+      "title": "UNSW 全校 HDR 行事曆：2028 Term 3（8 月入學）國際生主要獎學金 2027/8/13 截止",
+      "summary": "UNSW HDR 行事曆的國際生主要獎學金（Main Funding Schemes）時程：2028 Term 1（1 月開始）申請截止 2027/4/16、2027/7/23–8/6 發 offer；2028 Term 2（4 月開始）與 Term 3（8 月開始）申請截止 2027/8/13、2027/11/19–12/3 發 offer。2028 Research Term 3 於 2028/7/3 開放註冊、8/14 正式開始。影響：如果 ADA 學院也開放 Term 3 的國際生獎學金，H2 入學的送件期限就是 2027/8/13；但學院總頁目前寫每年只有 Term 1 一輪（見另一則），兩者需確認。",
+      "source": "https://www.unsw.edu.au/research/hdr/application/hdr-calendar-and-deadlines"
+    },
+    {
+      "id": "2026-12-21-unsw-ada-single-round",
+      "school": "unsw",
+      "kind": "scholarship",
+      "publishedAt": "",
+      "detectedAt": "2026-12-21",
+      "title": "UNSW ADA 學院總頁改版：國際生主要獎學金每年只有一輪，對應 HDR Term 1",
+      "summary": "學院總頁本週改版，拿掉原本的獎學金時程表，改寫為：ADA 每年只提供一輪國際生主要獎學金（RTPI/UIPA），對應 HDR Term 1；EOI 須在 UNSW 申請截止前至少 4 週送達，申請英文豁免再加 8 週。學系 Art & Design 頁仍寫「2028 Term 1、2 或 3 開始」並沿用 EOI 2027/3/12、申請 2027/4/16。影響：以 2028 H2 入學又要拿 UNSW 獎學金，可能只能走 2027/4/16 這一輪、再申請延到 Term 3，或改走 2027/8/13 的全校時程。請在聯繫教授時一併向學院（support.pgresearch.artdesign@unsw.edu.au）書面確認，在確認前以 2027/3/12 EOI 為準備期限。",
+      "source": "https://www.unsw.edu.au/arts-design-architecture/study-with-us/postgraduate-research/how-to-apply"
     }
   ]
 }
